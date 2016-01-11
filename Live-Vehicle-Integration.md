@@ -14,6 +14,6 @@ Before getting started with the project, it is important to have a proper workst
 ## Companion Computer Setup
 For the companion computer, we'll be using the [Jetson TK1](https://developer.nvidia.com/embedded-computing). The Jetson comes pre-installed with Ubuntu 14.04
 
-### Connecting the Jetson TK1 to the Pixhawk
+#### Connecting the Jetson TK1 to the Pixhawk
 1. The first step is to create a serial connection between the Pixhawk and the Jetson TK1. For this, we can use an FTDI cable with some modification to connect the _Telem 2_ port on the Pixhawk to the _USB_ port on the Jetson. Figure 1 details the connection between these two ports.
 ![FTDI to DF13 6-Pin Connector](http://i.imgur.com/GZC4veF.png)
