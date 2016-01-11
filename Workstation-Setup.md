@@ -1,1 +1,0 @@
-Before getting started with the project, it is important to have a proper workstation setup with all the required dependencies installed.
