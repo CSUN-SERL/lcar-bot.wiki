@@ -12,6 +12,7 @@ Before getting started with the project, it is important to have a proper workst
 * **Display:** x2 27" Monitors
 
 ## Companion Computer Setup
+![Jetson TK1](http://imgur.com/RjPasdz)
 For the companion computer, we'll be using the [Jetson TK1](https://developer.nvidia.com/embedded-computing). The Jetson comes pre-installed with Ubuntu 14.04
 
 #### Connecting the Jetson TK1 to the Pixhawk
