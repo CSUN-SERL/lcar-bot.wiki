@@ -1,4 +1,4 @@
-# Summary
+## Summary
 This section explains the process used to transition from simulation to testing with live vehicles. It is very important to thoroughly study the safety guidelines before performing any testing with a physical vehicle.
 
 ## Mobile Ground Control Station (MGCS) Setup
