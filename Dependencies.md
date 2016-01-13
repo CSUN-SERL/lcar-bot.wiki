@@ -1,0 +1,2 @@
+## Summary
+It is very important to install all the required dependencies before running any of the code presented in this repository. The required dependencies have been organized by their respective section of the project. 
