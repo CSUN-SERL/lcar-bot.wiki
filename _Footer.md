@@ -1,1 +1,1 @@
-California State University Northridge | LCAR Bot Senior Design Team 2015-2016
+California State University Northridge | LCAR Bot Senior Design Team
