@@ -19,3 +19,5 @@ For the companion computer, we'll be using the [Jetson TK1](https://developer.nv
 #### Connecting the Jetson TK1 to the Pixhawk
 1. The first step is to create a serial connection between the Pixhawk and the Jetson TK1. For this, we can use an FTDI cable with some modification to connect the _Telem 2_ port on the Pixhawk to the _USB_ port on the Jetson. Figure 1 details the connection between these two ports.
 ![FTDI to DF13 6-Pin Connector](http://i.imgur.com/GZC4veF.png)
+
+_Note: Ensure that the SYSID_THISMAV parameter on the FCU firmware matches the tgt_system in the launch file for running mavros. If the two do not agree, some topic will not be published and/or mavros will not work properly._
