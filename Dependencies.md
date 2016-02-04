@@ -1,8 +1,10 @@
 ## Summary
-It is very important to install all the required dependencies before running any of the code presented in this repository. The required dependencies have been organized by their respective section of the project. 
+It is very important to install all the required dependencies before running any of the code presented in this repository. The required dependencies have been organized by their respective section of the project. As a start, we recommend installing Ubuntu 14.04 LTS.
 
 ## ROS
-Install ROS Indigo
+Install ROS Indigo Desktop (`ros-indigo-desktop`) as per the instructions [here](http://wiki.ros.org/indigo/Installation). The desktop version (instead of `desktop-full`) is recommended for users looking to work with OpenCV 3.0. ROS comes with OpenCV 2.4 by default and will cause many dependency issues with programs that need version 3.0. We'll install OpenCV 3.0 in a later section.
+
+_Note: ROS can be installed on various different hardware platforms. Choose the right installation instructions based on your platform. For a normal computer with an installation of Ubuntu (13.10 or 14.04), simply choose [Ubuntu](http://wiki.ros.org/indigo/Installation/Ubuntu). Otherwise, [Ubuntu (armhf)](http://wiki.ros.org/indigo/Installation/UbuntuARM) offers instruction for other single board computers such as the Jetson TK1 and the Raspberry Pi._
 
 ##UAV Navigation and GCS
 
