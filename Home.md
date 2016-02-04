@@ -3,6 +3,7 @@ Welcome to the **LCAR Bot** - The Open Source effort to bring UAV's and humans t
 This project consists of three main ROS packages including rqt_gcs, mav_control, and machine_vision.
 
 ## Quick navigation
-1. UAV Control and Navigation
-2. Machine Learning Implementation
-3. Live Vehicle Integration (LVI)
+1. [Development Environment Setup](https://github.com/kPanesar/lcar-bot/wiki/Dependencies)
+2. UAV Control and Navigation
+3. Machine Learning Implementation
+4. Live Vehicle Integration (LVI)
