@@ -8,18 +8,19 @@ _Note: ROS can be installed on various different hardware platforms. Choose the 
 
 ##UAV Navigation and GCS
 
-* [angles](http://wiki.ros.org/angles)
-* [mavros](http://wiki.ros.org/mavros)
+* [mavros](http://wiki.ros.org/mavros), [mavros-msgs](http://wiki.ros.org/mavros_msgs)
+    * `sudo apt-get install ros-indigo-mavros ros-indigo-mavros-msgs`
 
 ## Machine Learning
-All the machine learning algorithms implemented in this repository depend on OpenCV version 3.x. By default, ROS (the desktop full install) installs OpenCV 2.4. To upgrade to OpenCV 3.x, it is important to first purge ROS completely. Run the following commands one-by-one in the terminal:
+All the machine learning algorithms implemented in this repository depend on OpenCV version 3.0. This section explains how to compile OpenCV 3.0 and relates ROS packages from source and setup all the dependencies.
 
-_**Note:** If you installed the base version of ROS, you can skip this step._
+_Note: If you had already, installed `ros-indigo-desktop-full` instead of `ros-indigo-desktop`, it is best to completely uninstall ROS and reinstall the correct version of ROS. To purge your system of ROS and OpenCV, please run the following commands one-by-one in the terminal:_
 
-    $: sudo apt-get purge ros-*
-    $: sudo apt-get purge libopencv
-    $: sudo apt-get autoremove
+```
+sudo apt-get purge ros-*
+sudo apt-get purge libopencv
+sudo apt-get autoremove
+```
 
-Next, 
-    
+Now that you have the correct version of ROS, free of OpenCV 2.4, we can proceed with the installation of version 3.0. Copy and paste the following bash script into a text editor and save it with a name such as `opencv3.bash` file. Now open a terminal and navigate to the directory where you bash file is stored. Execute the script using `./opencv3.bash`.
     
