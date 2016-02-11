@@ -36,6 +36,7 @@ cd ~/lcar-bot-files
 git clone https://github.com/ktossell/libuvc.git
 cd libuvc
 mkdir build
+cd build
 cmake -D CMAKE_INSTALL_PREFIX=/usr/local ..
 make
 make install
@@ -54,6 +55,13 @@ make install
 
 echo "/usr/local/lib" > /etc/ld.so.conf.d/opencv.conf
 ldconfig
+
+cd ~/lcar-bot-files
+git clone https://github.com/kPanesar/lcar-bot.git
+cd lcar-bot
+catkin_make
+
+chown -R $USER ~/lcar-bot-files
 
 ```
 
