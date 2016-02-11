@@ -23,4 +23,68 @@ sudo apt-get autoremove
 ```
 
 Now that you have the correct version of ROS, free of OpenCV 2.4, we can proceed with the installation of version 3.0. Copy and paste the following bash script into a text editor and save it with a name such as `opencv3.bash` file. Now open a terminal and navigate to the directory where you bash file is stored. Execute the script using `./opencv3.bash`.
+
+``` bash
+
+#install ros-indigo-desktop   (not full)
+#follow tutorial at ros wiki website
+sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
+apt-key adv --keyserver hkp://pool.sks-keyservers.net --recv-key 0xB01FA116
+apt-get update
+
+apt-get install -qq -y ros-indigo-desktop
+
+rosdep init
+rosdep update
+
+echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc
+source ~/.bashrc
+
+apt-get install -qq -y ros-indigo-mavros python-rosinstall
+
+
+#libusb
+
+
+mkdir ~/lcar-bot-files
+cd ~/lcar-bot-files
+wget -N -O libusb.tar.bz2 https://sourceforge.net/projects/libusb/files/libusb-1.0/libusb-1.0.9/libusb-1.0.9.tar.bz2/download
+tar jxf libusb.tar.bz2
+cd libusb-1.0.9
+./configure
+make
+make install
+
+
+#libuvc
+
+cd ~/lcar-bot-files
+git clone https://github.com/ktossell/libuvc.git
+cd libuvc
+mkdir build
+cmake -D CMAKE_INSTALL_PREFIX=/usr/local ..
+make
+make install
+
+
+#opencv
+#dependencies first
+
+apt-get install -qq -y libopencv-dev build-essential checkinstall cmake pkg-config yasm libjpeg-dev libjasper-dev libavcodec-dev libavformat-dev libswscale-dev libdc1394-22-dev libxine-dev libgstreamer0.10-dev libgstreamer-plugins-base0.10-dev libv4l-dev python-dev python-numpy libtbb-dev libqt4-dev libgtk2.0-dev libfaac-dev libmp3lame-dev libopencore-amrnb-dev libopencore-amrwb-dev libtheora-dev libvorbis-dev libxvidcore-dev x264 v4l-utils ffmpeg cmake qt5-default checkinstall
+wget -N -O opencv-3.0.0.zip http://sourceforge.net/projects/opencvlibrary/files/opencv-unix/3.0.0/opencv-3.0.0.zip/download
+unzip opencv-3.0.0.zip -d ~/lcar-bot-files
+cd ~/opencv-3.0.0
+mkdir build
+cd build
+cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local -D WITH_GTK=ON -D WITH_TBB=ON -D WITH_V4L=ON -D INSTALL_C_EXAMPLES=ON -D INSTALL_PYTHON_EXAMPLES=ON -D BUILD_EXAMPLES=ON -D WITH_OPENGL=ON ..
+make -j$(nproc)
+make install
+
+cd ~/lcar-bot-files
+git clone http://github.com/kpanesar/lcar-bot.git
+cd lcar-bot
+catkin_make
+ 
+```
+
     
