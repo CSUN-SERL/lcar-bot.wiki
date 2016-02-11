@@ -3,7 +3,7 @@ It is very important to install all the required dependencies before running any
 
 The following shell script automates most of the process for setting up the development environment for the project. If your Linux installation is free of ROS and OpenCV, you can just run the script to install all the dependencies. 
 
-In short, the following script will download and install `ros-indigo-desktop`, `opencv-3.0` and its dependencies, and `libuvc` from source and its dependencies. All downloaded files are located in `~/lcar-bot-files`. The only thing left to do at that point is to navigate to `~/lcar-bot-files`, clone the lcar-bot repository, and run catkin_make inside the `lcar-bot` folder. 
+In short, the following script will download and install `ros-indigo-desktop`, `opencv-3.0` and its' dependencies, and `libuvc` from source and its' dependencies. All downloaded files are located in `~/lcar-bot-files`. The only thing left to do at that point is to navigate to `~/lcar-bot-files`, clone the lcar-bot repository, and run catkin_make inside the `lcar-bot` folder. 
 To get started, open a text editor of choice, copy the script into it and save it as `install-lcar-bot.sh` to your home directory and close. Then open a new terminal and type `chmod +x install-lcar-bot.sh`. Lastly, type `./install-lcar-bot.sh` and hit enter. Sit back and relax, the script will take some time to finish.
 
 _Note: If you have already installed `ros-indigo-desktop-full` instead of `ros-indigo-desktop`, it is best to completely uninstall ROS and reinstall the correct version of ROS. Same goes for OpenCV. If you have version 2.4 of OpenCV installed, it's best to remove that as well. To purge your system of ROS and OpenCV before running the script, run `sudo apt-get purge ros-*`, `sudo apt-get purge libopencv`, and `sudo apt-get autoremove` in the terminal, respectively._
@@ -22,7 +22,7 @@ source ~/.bashrc
 apt-get install -y ros-indigo-mavros python-rosinstall ros-indigo-image-transport
 
 #-------------------------------libusb--------------------------------
-mkdir ~/lcar-bot-files
+mkdir -p ~/lcar-bot-files
 cd ~/lcar-bot-files
 wget -N -O libusb.tar.bz2 https://sourceforge.net/projects/libusb/files/libusb-1.0/libusb-1.0.9/libusb-1.0.9.tar.bz2/download
 tar jxf libusb.tar.bz2
