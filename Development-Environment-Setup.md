@@ -19,7 +19,7 @@ rosdep init
 rosdep update
 echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc
 source ~/.bashrc
-apt-get install -y ros-indigo-mavros python-rosinstall
+apt-get install -y ros-indigo-mavros python-rosinstall ros-indigo-image-transport
 
 #-------------------------------libusb--------------------------------
 mkdir ~/lcar-bot-files
