@@ -24,6 +24,9 @@ sudo apt-get autoremove
 
 Now that you have the correct version of ROS, free of OpenCV 2.4, we can proceed with the installation of version 3.0. Copy and paste the following bash script into a text editor and save it with a name such as `opencv3.bash` file. Now open a terminal and navigate to the directory where you bash file is stored. Execute the script using `./opencv3.bash`.
 
+
+Theoretically, the following script should download and install ros-indigo-desktop, opencv-3.0 and its dependencies, libuvc from source and its dependencies, and git clone lcar-bot for you. All downloaded files are located in ~/lcar-bot-files. The only left to do at that point is to close and reopen your terminal, navigate to ~/lcar-bot-file/lcar-bot and run catkin_make. Open your editor of choice, copy the script into it and save it as "install-lcar-bot.sh" to your home directory and close. Then chmod +x install-lcar-bot.sh in the terminal, then: /.install-lcar-bot.sh
+
 ``` bash
 
 #install ros-indigo-desktop   (not full)
@@ -83,7 +86,6 @@ make install
 cd ~/lcar-bot-files
 git clone http://github.com/kpanesar/lcar-bot.git
 cd lcar-bot
-catkin_make
  
 ```
 
