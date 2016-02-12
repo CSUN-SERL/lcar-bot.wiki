@@ -63,7 +63,8 @@ source ~/.bashrc
 catkin_make
 source ~/lcar-bot-files/lcar-bot/devel/setup.bash
 
-chown $USER -R ~/lcar-bot-files
+cd ~/
+chown -R $USER lcar-bot-files/
 
 ```
 
