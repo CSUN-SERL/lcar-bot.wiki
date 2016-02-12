@@ -59,10 +59,11 @@ ldconfig
 cd ~/lcar-bot-files
 git clone https://github.com/kPanesar/lcar-bot.git
 cd lcar-bot
+source ~/.bashrc
 catkin_make
 source ~/lcar-bot-files/lcar-bot/devel/setup.bash
 
-chown -R $USER ~/lcar-bot-files
+chown $USER -R ~/lcar-bot-files
 
 ```
 
