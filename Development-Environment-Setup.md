@@ -68,4 +68,10 @@ chown -R $USER lcar-bot-files/
 
 ```
 
+Lastly, we need to modify the udev rules. Add the following code to a new file called `LI_Stereo.rules` and save it in the `/etc/udev/rules.d` directory:
+
+```
+SUBSYSTEMS=="usb", ATTRS{manufacturer}=="Leopard Imaging", ATTRS{product}=="LI-STEREO", GROUP:="video"
+```
+
     
