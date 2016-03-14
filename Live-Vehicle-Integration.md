@@ -21,3 +21,7 @@ For the companion computer, we'll be using the [Jetson TK1](https://developer.nv
 ![FTDI to DF13 6-Pin Connector](http://i.imgur.com/GZC4veF.png)
 
 _Note: Ensure that the SYSID_THISMAV parameter on the FCU firmware matches the tgt_system in the launch file for running mavros. If the two do not agree, some topic will not be published and/or mavros will not work properly._
+
+##Tuning Parameters
+Testing with a live vehicle introduces a lot of sensor noise and therefore more drift. This can be alleviated to a certain extent by tuning the vehicle properly. On the PX4 flight stack, the following parameters should be tuned carefully:
+* LNDMC_THR_MAX: Multicopter max throttle
