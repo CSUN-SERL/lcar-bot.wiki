@@ -25,3 +25,5 @@ _Note: Ensure that the SYSID_THISMAV parameter on the FCU firmware matches the t
 ##Tuning Parameters
 Testing with a live vehicle introduces a lot of sensor noise and therefore more drift. This can be alleviated to a certain extent by tuning the vehicle properly. On the PX4 flight stack, the following parameters should be tuned carefully:
 * LNDMC_THR_MAX: Multicopter max throttle
+* MPC_Z_VEL_MAX: Maximum vertical velocity in AUTO mode and endpoint for stabilized modes (ALTCTRL, POSCTRL).
+* [INAV_W_Z_BARO](https://pixhawk.org/firmware/parameters#position_estimator_inav): Weight (cutoff frequency) for barometer altitude measurements.
