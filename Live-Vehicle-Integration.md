@@ -27,3 +27,10 @@ Testing with a live vehicle introduces a lot of sensor noise and therefore more 
 * LNDMC_THR_MAX: Multicopter max throttle
 * MPC_Z_VEL_MAX: Maximum vertical velocity in AUTO mode and endpoint for stabilized modes (ALTCTRL, POSCTRL).
 * [INAV_W_Z_BARO](https://pixhawk.org/firmware/parameters#position_estimator_inav): Weight (cutoff frequency) for barometer altitude measurements.
+
+It is also a good idea to properly trim the RC values so that the vehicle can hover without too much drift.
+* RC Channel 3: Throttle
+* RC Channel 4: Yaw [Increase RC4_TRIM to Yaw left]
+* RC Channel 1: Roll [Increase RC1_TRIM to Roll left]
+* RC Channel 2: Pitch [Increase RC2_TRIM to pitch forward]
+
