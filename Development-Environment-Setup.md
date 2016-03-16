@@ -75,6 +75,11 @@ SUBSYSTEMS=="usb", ATTRS{manufacturer}=="Leopard Imaging", ATTRS{product}=="LI-S
 ```
 
 
+The following is a list of updated packages to ensure that:
+     1. Your installation does not have any OpenCV-2.4 dependencies
+     2. Your installation will work with OpenCV-3.0
+        (At the time of this writing stereo_image_proc needed to be manually updated to work with OpenCV-3.0)
+
 ```
 GCS
 From apt-get:
