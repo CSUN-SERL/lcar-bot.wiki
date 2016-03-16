@@ -111,9 +111,12 @@ From github:
 
 
 On the jetson
-	apt-get :
+	apt-get:
 		Ros-indigo-mavros
 		Ros-indigo-mavros-extras
-…. All packages from GCS except rqt 
+                …. All packages from GCS except rqt
+         ]
+        github:
+                Same as above but without rqt         
 ```
     
