@@ -74,4 +74,41 @@ Lastly, we need to modify the udev rules. Add the following code to a new file c
 SUBSYSTEMS=="usb", ATTRS{manufacturer}=="Leopard Imaging", ATTRS{product}=="LI-STEREO", GROUP:="video"
 ```
 
+
+```
+GCS
+From apt-get:
+	ros-indigo-ros-base (avoiding opencv 2.4)
+	ros-indigo-tf
+	ros-indigo-tf2
+	ros-indigo-tf2-geometry-msgs
+	ros-indigo-angles
+	ros-indigo-geometry-msgs
+Ros-indigo-mavros 
+	Ros-indigo-qt-gui
+	ros-indigio-qt-gui-cpp
+	ros-indigo-camera-calibration-parsers
+	ros-indigo-camera-info-manager
+	ros-indigo-image-transport
+	Ros-indigo-eigen-conversions
+	ros-indigo-rosbridge
+	
+From github:
+	image_pipeline (edit to work with opencv-3)
+	url: https://github.com/ros-perception/image_pipeline.git
+
+	vision_opencv 
+	url: https://github.com/mikejmills/vision_opencv.git
+
+	rqt
+	url: https://github.com/ros-visualization/rqt.git
+
+
+
+On the jetson
+	apt-get :
+		Ros-indigo-mavros
+		Ros-indigo-mavros-extras
+…. All packages from GCS except rqt 
+```
     
