@@ -35,3 +35,5 @@ It is also a good idea to properly trim the RC values so that the vehicle can ho
 * RC Channel 1: Roll [Increase RC1_TRIM to Roll left]
 * RC Channel 2: Pitch [Increase RC2_TRIM to pitch forward]
 
+For Motive Tracker setup, ensure that the yaw is pointing in the right direction!! It is very important. Otherwise, you'll notice a lot of drifting behavior.
+
