@@ -26,5 +26,4 @@
                 ,1.1       // scale factor
                 ,2       // final threshold
                 ,false // use mean shift grouping?
-                );
-`
+                );`
