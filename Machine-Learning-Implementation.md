@@ -20,10 +20,10 @@
                     image,
                     detected_objects
                     ,weights
-                    ,0.8         // hit threshold
+                    ,0.8       // hit threshold
                     ,Size(8,8) // step size
                     ,Size(8,8) // padding
                     ,1.1       // scale factor
-                    ,2       // final threshold
-                    ,false // use mean shift grouping?
+                    ,2         // final threshold
+                    ,false     // use mean shift grouping?
                     );
