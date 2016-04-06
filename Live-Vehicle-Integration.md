@@ -38,7 +38,7 @@ It is also a good idea to properly trim the RC values so that the vehicle can ho
 For Motive Tracker setup, ensure that the yaw is pointing in the right direction!! It is very important. Otherwise, you'll notice a lot of drifting behavior.
 
 
-Theme:
+## Theme
 
 Background:
 background-color: rgb(48, 57, 80);
