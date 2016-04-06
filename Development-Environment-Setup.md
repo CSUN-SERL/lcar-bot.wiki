@@ -119,4 +119,10 @@ On the jetson
         github:
                 Same as above but without rqt         
 ```
-    
+
+
+##Running Nodes
+###Jetson 
+Stereo Driver, stereo Image Proc, VRPN Client, and Mavros
+###GCS
+rqt_gcs (with UAV control), Object Detection
