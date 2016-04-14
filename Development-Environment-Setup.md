@@ -135,10 +135,10 @@ deb-src http://ports.ubuntu.com/ubuntu-ports/ trusty-updates main
 deb http://ports.ubuntu.com/ubuntu-ports/ trusty-security main
 deb-src http://ports.ubuntu.com/ubuntu-ports/ trusty-security main
 ```
-Once the sources list has been updated, fire up the terminal and update the package list by running `sudo apt-get update`. Once achieved, follow the Development Setup guide to 
+Once the sources list has been updated, fire up the terminal and update the package list by running `sudo apt-get update`. Once achieved, install `ros-indigo-base` according to the (ROS Wiki)[http://wiki.ros.org/NvidiaJetsonTK1]. The lcar-bot shell script detailed above in the Summary section can now be followed to install the rest of the dependencies.
 
 ##Running Nodes
-###Jetson 
+###On the Jetson 
 Stereo Driver, stereo Image Proc, VRPN Client, and Mavros
-###GCS
+###On the GCS Computer
 rqt_gcs (with UAV control), Object Detection
