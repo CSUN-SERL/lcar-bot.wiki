@@ -46,23 +46,3 @@ It is also a good idea to properly trim the RC values so that the vehicle can ho
 * RC Channel 2: Pitch [Increase RC2_TRIM to pitch forward]
 
 For Motive Tracker setup, ensure that the yaw is pointing in the right direction!! It is very important. Otherwise, you'll notice a lot of drifting behavior.
-
-
-## Theme
-
-Background:
-background-color: rgb(48, 57, 80);
-
-Text Color:
-color: rgb(240, 240, 240);
-
-Border:
-border-radius: 5px;
-
-yes/Confirm Button:
-background-color: rgb(64, 89, 145);
-color: rgb(240, 240, 240);
-
-No/Cancel Button: 
-background-color: rgb(161, 20, 40);
-color: rgb(240, 240, 240);
