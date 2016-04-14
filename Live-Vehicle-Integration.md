@@ -2,9 +2,9 @@
 This section explains the process used to transition from simulation to testing with live vehicles. It is very important to thoroughly study the safety guidelines before performing any testing with a physical vehicle.
 
 ## Mobile Ground Control Station (MGCS) Setup
-Before getting started with the project, it is important to have a proper workstation setup with all the required dependencies installed.
+Before getting started with the project, it is important to have a proper workstation setup with all the required dependencies installed. If you have not already, please follow the development environment setup guide on [this](https://github.com/kPanesar/lcar-bot/wiki/Development-Environment-Setup) page.
 
-**System Specifications:**
+**GCS Computer Specifications:**
 * **CPU:** Intel Core i7 4770
 * **Motherboard:** Asus Z97 Mini ITX w/ WiFi
 * **Graphics Card:** EVGA GTX 970
@@ -12,6 +12,16 @@ Before getting started with the project, it is important to have a proper workst
 * **Display:** x2 27" Monitors
 
 ## Companion Computer Setup
+
+**Companion Computer Nvidia Jetson TK1 Specifications:**
+* CPU: Quad-Core Arm Cortex A15
+* 2 GB x16 Memory with 64-bit Width
+* 16 GB 4.51 eMMC Memory
+* 1 Full-Size HDMI Port
+* 1 USB 3.0 Port, A
+
+*See more at [Nvidia's Website](http://www.nvidia.com/object/jetson-tk1-embedded-dev-kit.html)*
+
 For the companion computer, we'll be using the [Jetson TK1](https://developer.nvidia.com/embedded-computing). The Jetson comes pre-installed with Ubuntu 14.04. However, some initial setup has to be completed before it is ready to be integrated into the system. This section details the necessary steps.
 
 ![Jetson TK1](http://i.imgur.com/RjPasdz.png?1)
