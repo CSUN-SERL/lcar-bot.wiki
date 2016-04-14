@@ -13,6 +13,8 @@ Before getting started with the project, it is important to have a proper workst
 
 ## Companion Computer Setup
 
+![Jetson TK1](http://i.imgur.com/RjPasdz.png?1)
+
 **Companion Computer Nvidia Jetson TK1 Specifications:**
 * CPU: Quad-Core Arm Cortex A15
 * 2 GB x16 Memory with 64-bit Width
@@ -21,20 +23,6 @@ Before getting started with the project, it is important to have a proper workst
 * 1 USB 3.0 Port, A
 
 *See more at [Nvidia's Website](http://www.nvidia.com/object/jetson-tk1-embedded-dev-kit.html)*
-
-For the companion computer, we'll be using the [Jetson TK1](https://developer.nvidia.com/embedded-computing). The Jetson comes pre-installed with Ubuntu 14.04. However, some initial setup has to be completed before it is ready to be integrated into the system. This section details the necessary steps.
-
-![Jetson TK1](http://i.imgur.com/RjPasdz.png?1)
-
-First, change the sources list on the Jetson to get the proper arm packages. The default sources list results in some missing arm packages.
-```
-deb http://ports.ubuntu.com/ubuntu-ports/ trusty main
-deb-src http://ports.ubuntu.com/ubuntu-ports/ trusty main
-deb http://ports.ubuntu.com/ubuntu-ports/ trusty-updates main
-deb-src http://ports.ubuntu.com/ubuntu-ports/ trusty-updates main
-deb http://ports.ubuntu.com/ubuntu-ports/ trusty-security main
-deb-src http://ports.ubuntu.com/ubuntu-ports/ trusty-security main
-```
 
 #### Connecting the Jetson TK1 to the Pixhawk
 1. The first step is to create a serial connection between the Pixhawk and the Jetson TK1. For this, we can use an FTDI cable with some modification to connect the _Telem 2_ port on the Pixhawk to the _USB_ port on the Jetson. Figure 1 details the connection between these two ports.
